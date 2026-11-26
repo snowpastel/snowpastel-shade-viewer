@@ -1,0 +1,70 @@
+{
+  "format_version": 1,
+  "record_date_jst": "2026-11-27",
+  "note": "Pinned source acquisition only; no build, code execution, or redistribution permission is implied.",
+  "sources": [
+    {
+      "name": "reshade-6.8.0",
+      "url": "https://github.com/crosire/reshade.git",
+      "commit": "18deaa52de0c425a78b329e9cb3c497281cd00ec",
+      "group": "reference"
+    },
+    {
+      "name": "reshade-shaders-slim",
+      "url": "https://github.com/crosire/reshade-shaders.git",
+      "commit": "fd0022170615ce0d8162d219bff07232fa6dd84f",
+      "group": "reference"
+    },
+    {
+      "name": "quint",
+      "url": "https://github.com/martymcmodding/qUINT.git",
+      "commit": "98fed77b26669202027f575a6d8f590426c21ebd",
+      "group": "reference"
+    },
+    {
+      "name": "gshade-reference",
+      "url": "https://github.com/Mortalitas/GShade.git",
+      "commit": "1faaafb252099ff7aebaa7aebba0f7c9b4b26397",
+      "group": "reference",
+      "sparse_paths": [
+        "/README.md",
+        "/LICENSE.md",
+        "/GShade.ini",
+        "/Shaders/",
+        "/ComputeShaders/",
+        "/AGENTS.md"
+      ]
+    },
+    {
+      "name": "ipsushade-reference",
+      "url": "https://github.com/ipsusu/ipsuShade.git",
+      "commit": "e14388f190e1dc5de460ae11e7f0e9b780c8f308",
+      "group": "reference",
+      "sparse_paths": [
+        "/README.md",
+        "/LICENSE.md",
+        "/reshade-presets/",
+        "/reshade-shaders/Shaders/",
+        "/AGENTS.md"
+      ]
+    },
+    {
+      "name": "secondlife-viewer-26.5",
+      "url": "https://github.com/secondlife/viewer.git",
+      "commit": "c74c2c9bcbee16aef25b47487fb3211d4d5fe238",
+      "group": "baseline"
+    },
+    {
+      "name": "build-variables",
+      "url": "https://github.com/secondlife/build-variables.git",
+      "commit": "f8fad0dbbf6c821e1ae6e254e1ed203e93815a94",
+      "group": "baseline"
+    },
+    {
+      "name": "master-message-template",
+      "url": "https://github.com/secondlife/master-message-template.git",
+      "commit": "9e1954e67f9ff99e0a6335457cda92a9f84a02a1",
+      "group": "baseline"
+    }
+  ]
+}
