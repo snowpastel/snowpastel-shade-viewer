@@ -1,0 +1,1502 @@
+{
+  "method": "Parse root Techniques separately from TechniqueSorting and inactive sections. File-name existence is not proof of technique/version/include/texture compatibility.",
+  "ini_file_count": 53,
+  "presets_with_active_techniques": 49,
+  "active_fx_frequency": {
+    "MultiLUT.fx": 49,
+    "Glamayre_Fast_Effects.fx": 42,
+    "MartysMods_MXAO.fx": 35,
+    "PD80_03_Filmic_Adaptation.fx": 35,
+    "KeepUI.fx": 28,
+    "Clarity.fx": 21,
+    "Clarity2.fx": 21,
+    "Deband.fx": 21,
+    "MartysMods_LAUNCHPAD.fx": 21,
+    "MartysMods_SHARPEN.fx": 21,
+    "qUINT_mxao.fx": 21,
+    "MartysMods_LOCALLAPLACIAN.fx": 14,
+    "qUINT_dof.fx": 7,
+    "CinematicDOF.fx": 7,
+    "qUINT_lightroom.fx": 7,
+    "MartysMods_CLARITY.fx": 7,
+    "MartysMods_DEPTHOFFIELD.fx": 7,
+    "ZN_DAMP_RT.fx": 7,
+    "qUINT_rtgi.fx": 7
+  },
+  "files": [
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p1. gameplayLite (MAX FPS)/ipsusuGameplayLite - Amber.ini",
+      "active_techniques": [
+        "MultiLUT@MultiLUT.fx"
+      ],
+      "active_effect_files": [
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p1. gameplayLite (MAX FPS)/ipsusuGameplayLite - Cool.ini",
+      "active_techniques": [
+        "MultiLUT@MultiLUT.fx"
+      ],
+      "active_effect_files": [
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p1. gameplayLite (MAX FPS)/ipsusuGameplayLite - Crystal.ini",
+      "active_techniques": [
+        "MultiLUT@MultiLUT.fx"
+      ],
+      "active_effect_files": [
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p1. gameplayLite (MAX FPS)/ipsusuGameplayLite - Melon.ini",
+      "active_techniques": [
+        "MultiLUT@MultiLUT.fx"
+      ],
+      "active_effect_files": [
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p1. gameplayLite (MAX FPS)/ipsusuGameplayLite - Pastel.ini",
+      "active_techniques": [
+        "MultiLUT@MultiLUT.fx"
+      ],
+      "active_effect_files": [
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p1. gameplayLite (MAX FPS)/ipsusuGameplayLite - Vanilla.ini",
+      "active_techniques": [
+        "MultiLUT@MultiLUT.fx"
+      ],
+      "active_effect_files": [
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p1. gameplayLite (MAX FPS)/ipsusuGameplayLite - Warm.ini",
+      "active_techniques": [
+        "MultiLUT@MultiLUT.fx"
+      ],
+      "active_effect_files": [
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p2. questingLite (Max Quality for FPS)/- Note -  Disable Glamarye_Fast_Effects for even more FPS.ini",
+      "active_techniques": [],
+      "active_effect_files": [],
+      "sorting_entry_count": 0,
+      "section_count": 0,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p2. questingLite (Max Quality for FPS)/ipsusuQuestingLite - Amber.ini",
+      "active_techniques": [
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 7,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p2. questingLite (Max Quality for FPS)/ipsusuQuestingLite - Cool.ini",
+      "active_techniques": [
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 7,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p2. questingLite (Max Quality for FPS)/ipsusuQuestingLite - Crystal.ini",
+      "active_techniques": [
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 7,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p2. questingLite (Max Quality for FPS)/ipsusuQuestingLite - Melon.ini",
+      "active_techniques": [
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 7,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p2. questingLite (Max Quality for FPS)/ipsusuQuestingLite - Pastel.ini",
+      "active_techniques": [
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 7,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p2. questingLite (Max Quality for FPS)/ipsusuQuestingLite - Vanilla.ini",
+      "active_techniques": [
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 7,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g1. ipsusuLite (Max FPS)/p2. questingLite (Max Quality for FPS)/ipsusuQuestingLite - Warm.ini",
+      "active_techniques": [
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 7,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g2. ipsusuGameplay (FPS and Quality)/- Note -  Enable Fast AO under Glamarye_Fast_Effects for better quality.ini",
+      "active_techniques": [],
+      "active_effect_files": [],
+      "sorting_entry_count": 0,
+      "section_count": 0,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g2. ipsusuGameplay (FPS and Quality)/ipsusuGameplay - Amber.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "MultiLUT@MultiLUT.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g2. ipsusuGameplay (FPS and Quality)/ipsusuGameplay - Cool.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "MultiLUT@MultiLUT.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g2. ipsusuGameplay (FPS and Quality)/ipsusuGameplay - Crystal.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "MultiLUT@MultiLUT.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g2. ipsusuGameplay (FPS and Quality)/ipsusuGameplay - Melon.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "MultiLUT@MultiLUT.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g2. ipsusuGameplay (FPS and Quality)/ipsusuGameplay - Pastel.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "MultiLUT@MultiLUT.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g2. ipsusuGameplay (FPS and Quality)/ipsusuGameplay - Vanilla.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "MultiLUT@MultiLUT.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g2. ipsusuGameplay (FPS and Quality)/ipsusuGameplay - Warm.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "MultiLUT@MultiLUT.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MultiLUT.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g3. ipsusuQuesting (Max Quality)/ipsusuQuesting - Amber.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g3. ipsusuQuesting (Max Quality)/ipsusuQuesting - Cool.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g3. ipsusuQuesting (Max Quality)/ipsusuQuesting - Crystal.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g3. ipsusuQuesting (Max Quality)/ipsusuQuesting - Melon.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g3. ipsusuQuesting (Max Quality)/ipsusuQuesting - Pastel.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g3. ipsusuQuesting (Max Quality)/ipsusuQuesting - Vanilla.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/g3. ipsusuQuesting (Max Quality)/ipsusuQuesting - Warm.ini",
+      "active_techniques": [
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_MXAO.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx"
+      ],
+      "sorting_entry_count": 525,
+      "section_count": 5,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_MXAO.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s1. ipsusuScreenie (Simple Screenshots)/ipsusuScreenie - Amber.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "ADOF@qUINT_dof.fx",
+        "Deband@Deband.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_dof.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 518,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s1. ipsusuScreenie (Simple Screenshots)/ipsusuScreenie - Cool.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "ADOF@qUINT_dof.fx",
+        "Deband@Deband.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_dof.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 518,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s1. ipsusuScreenie (Simple Screenshots)/ipsusuScreenie - Crystal.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "ADOF@qUINT_dof.fx",
+        "Deband@Deband.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_dof.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 518,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s1. ipsusuScreenie (Simple Screenshots)/ipsusuScreenie - Melon.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "ADOF@qUINT_dof.fx",
+        "Deband@Deband.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_dof.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 518,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s1. ipsusuScreenie (Simple Screenshots)/ipsusuScreenie - Pastel.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "ADOF@qUINT_dof.fx",
+        "Deband@Deband.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_dof.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 518,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s1. ipsusuScreenie (Simple Screenshots)/ipsusuScreenie - Vanilla.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "ADOF@qUINT_dof.fx",
+        "Deband@Deband.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_dof.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 518,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s1. ipsusuScreenie (Simple Screenshots)/ipsusuScreenie - Warm.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "ADOF@qUINT_dof.fx",
+        "Deband@Deband.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_dof.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 518,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s2. ipsusuUltimate (Advanced Screenshots)/- Note - Enable 'DAMP RT' for Raytraced Global Illumination.ini",
+      "active_techniques": [],
+      "active_effect_files": [],
+      "sorting_entry_count": 0,
+      "section_count": 0,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s2. ipsusuUltimate (Advanced Screenshots)/ipsusuUltimate - Amber.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Lightroom@qUINT_lightroom.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "CinematicDOF@CinematicDOF.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "CinematicDOF.fx",
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_lightroom.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s2. ipsusuUltimate (Advanced Screenshots)/ipsusuUltimate - Cool.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Lightroom@qUINT_lightroom.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "CinematicDOF@CinematicDOF.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "CinematicDOF.fx",
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_lightroom.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s2. ipsusuUltimate (Advanced Screenshots)/ipsusuUltimate - Crystal.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Lightroom@qUINT_lightroom.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "CinematicDOF@CinematicDOF.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "CinematicDOF.fx",
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_lightroom.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s2. ipsusuUltimate (Advanced Screenshots)/ipsusuUltimate - Melon.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Lightroom@qUINT_lightroom.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "CinematicDOF@CinematicDOF.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "CinematicDOF.fx",
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_lightroom.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s2. ipsusuUltimate (Advanced Screenshots)/ipsusuUltimate - Pastel.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Lightroom@qUINT_lightroom.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "CinematicDOF@CinematicDOF.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "CinematicDOF.fx",
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_lightroom.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s2. ipsusuUltimate (Advanced Screenshots)/ipsusuUltimate - Vanilla.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Lightroom@qUINT_lightroom.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "CinematicDOF@CinematicDOF.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "CinematicDOF.fx",
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_lightroom.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s2. ipsusuUltimate (Advanced Screenshots)/ipsusuUltimate - Warm.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "Lightroom@qUINT_lightroom.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "CinematicDOF@CinematicDOF.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "CinematicDOF.fx",
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "qUINT_lightroom.fx",
+        "qUINT_mxao.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 20,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s3. ipsusuProSuite (Requires Paid Shaders)/- Note -  Check README for list of required shaders.ini",
+      "active_techniques": [],
+      "active_effect_files": [],
+      "sorting_entry_count": 0,
+      "section_count": 0,
+      "active_fx_not_in_acquired_sources": []
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s3. ipsusuProSuite (Requires Paid Shaders)/ipsusuProSuite - Amber.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "ZN_DAMPRT_A26@ZN_DAMP_RT.fx",
+        "RTGlobalIllumination@qUINT_rtgi.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "MartysMods_Clarity@MartysMods_CLARITY.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "MartysMods_DOF@MartysMods_DEPTHOFFIELD.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "ZN_DAMP_RT.fx",
+        "qUINT_mxao.fx",
+        "qUINT_rtgi.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 26,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "qUINT_rtgi.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s3. ipsusuProSuite (Requires Paid Shaders)/ipsusuProSuite - Cool.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "ZN_DAMPRT_A26@ZN_DAMP_RT.fx",
+        "RTGlobalIllumination@qUINT_rtgi.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "MartysMods_Clarity@MartysMods_CLARITY.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "MartysMods_DOF@MartysMods_DEPTHOFFIELD.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "ZN_DAMP_RT.fx",
+        "qUINT_mxao.fx",
+        "qUINT_rtgi.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 26,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "qUINT_rtgi.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s3. ipsusuProSuite (Requires Paid Shaders)/ipsusuProSuite - Crystal.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "ZN_DAMPRT_A26@ZN_DAMP_RT.fx",
+        "RTGlobalIllumination@qUINT_rtgi.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "MartysMods_Clarity@MartysMods_CLARITY.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "MartysMods_DOF@MartysMods_DEPTHOFFIELD.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "ZN_DAMP_RT.fx",
+        "qUINT_mxao.fx",
+        "qUINT_rtgi.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 26,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "qUINT_rtgi.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s3. ipsusuProSuite (Requires Paid Shaders)/ipsusuProSuite - Melon.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "ZN_DAMPRT_A26@ZN_DAMP_RT.fx",
+        "RTGlobalIllumination@qUINT_rtgi.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "MartysMods_Clarity@MartysMods_CLARITY.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "MartysMods_DOF@MartysMods_DEPTHOFFIELD.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "ZN_DAMP_RT.fx",
+        "qUINT_mxao.fx",
+        "qUINT_rtgi.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 26,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "qUINT_rtgi.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s3. ipsusuProSuite (Requires Paid Shaders)/ipsusuProSuite - Pastel.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "ZN_DAMPRT_A26@ZN_DAMP_RT.fx",
+        "RTGlobalIllumination@qUINT_rtgi.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "MartysMods_Clarity@MartysMods_CLARITY.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "MartysMods_DOF@MartysMods_DEPTHOFFIELD.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "ZN_DAMP_RT.fx",
+        "qUINT_mxao.fx",
+        "qUINT_rtgi.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 26,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "qUINT_rtgi.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s3. ipsusuProSuite (Requires Paid Shaders)/ipsusuProSuite - Vanilla.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "ZN_DAMPRT_A26@ZN_DAMP_RT.fx",
+        "RTGlobalIllumination@qUINT_rtgi.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "MartysMods_Clarity@MartysMods_CLARITY.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "MartysMods_DOF@MartysMods_DEPTHOFFIELD.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "ZN_DAMP_RT.fx",
+        "qUINT_mxao.fx",
+        "qUINT_rtgi.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 26,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "qUINT_rtgi.fx"
+      ]
+    },
+    {
+      "path": "sources/ipsushade-reference/reshade-presets/ipsuShade/s3. ipsusuProSuite (Requires Paid Shaders)/ipsusuProSuite - Warm.ini",
+      "active_techniques": [
+        "MartysMods_Launchpad@MartysMods_LAUNCHPAD.fx",
+        "FFKeepUI@KeepUI.fx",
+        "prod80_03_FilmicTonemap@PD80_03_Filmic_Adaptation.fx",
+        "MultiLUT@MultiLUT.fx",
+        "ZN_DAMPRT_A26@ZN_DAMP_RT.fx",
+        "RTGlobalIllumination@qUINT_rtgi.fx",
+        "MartysMods_MXAO@MartysMods_MXAO.fx",
+        "MXAO@qUINT_mxao.fx",
+        "qMXAO@qUINT_mxao.fx",
+        "MartysMods_Clarity@MartysMods_CLARITY.fx",
+        "Clarity@Clarity.fx",
+        "Clarity2@Clarity2.fx",
+        "MartysMods_LocalLaplacian@MartysMods_LOCALLAPLACIAN.fx",
+        "MartyMods_Sharpen@MartysMods_SHARPEN.fx",
+        "Glamarye_Fast_Effects_with_Fake_GI@Glamayre_Fast_Effects.fx",
+        "MartysMods_DOF@MartysMods_DEPTHOFFIELD.fx",
+        "Deband@Deband.fx",
+        "FFRestoreUI@KeepUI.fx"
+      ],
+      "active_effect_files": [
+        "Clarity.fx",
+        "Clarity2.fx",
+        "Deband.fx",
+        "Glamayre_Fast_Effects.fx",
+        "KeepUI.fx",
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "MultiLUT.fx",
+        "PD80_03_Filmic_Adaptation.fx",
+        "ZN_DAMP_RT.fx",
+        "qUINT_mxao.fx",
+        "qUINT_rtgi.fx"
+      ],
+      "sorting_entry_count": 526,
+      "section_count": 26,
+      "active_fx_not_in_acquired_sources": [
+        "MartysMods_CLARITY.fx",
+        "MartysMods_DEPTHOFFIELD.fx",
+        "MartysMods_LAUNCHPAD.fx",
+        "MartysMods_LOCALLAPLACIAN.fx",
+        "MartysMods_MXAO.fx",
+        "MartysMods_SHARPEN.fx",
+        "qUINT_rtgi.fx"
+      ]
+    }
+  ]
+}
