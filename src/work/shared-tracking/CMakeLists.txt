@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 3.23)
+project(SnowPastelSharedTrackingRuntime LANGUAGES C CXX)
+get_filename_component(HEAD_PROJECT "${CMAKE_CURRENT_SOURCE_DIR}/../.." ABSOLUTE)
+set(HEAD_BASE "${HEAD_PROJECT}/experiments/viewer-fx-explorer")
+add_subdirectory("${HEAD_BASE}" explorer)
+get_target_property(head_runtime_sources ReShade SOURCES)
+list(REMOVE_ITEM head_runtime_sources "${HEAD_BASE}/runtime/snowpastel_runtime.cpp")
+list(APPEND head_runtime_sources "${CMAKE_CURRENT_SOURCE_DIR}/runtime/snowpastel_runtime.cpp")
+set_property(TARGET ReShade PROPERTY SOURCES "${head_runtime_sources}")
+target_include_directories(ReShade PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/runtime" "${HEAD_BASE}")
+set_target_properties(ReShade PROPERTIES OUTPUT_NAME SnowPastelSharedTracking
+    RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")

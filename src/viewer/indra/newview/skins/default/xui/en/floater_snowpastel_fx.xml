@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<floater name="snowpastel_fx" title="SCREEN EFFECTS" width="520" height="350"
+ layout="topleft" save_rect="true" can_resize="false" can_minimize="true">
+    <string name="sepia">Sepia (original SweetFX)</string>
+    <string name="mono">Monochrome</string>
+    <string name="loaded">Effect ready — world only</string>
+    <string name="off">Effects off — normal world display</string>
+    <string name="pending">Waiting for the world / loading effect…</string>
+    <string name="failed">Could not load effect. World displays normally.</string>
+    <string name="fx_default">Using the FX default</string>
+    <string name="adjusted">Using your strength setting</string>
+    <string name="strength_unavailable">Load an FX with Strength to adjust it.</string>
+    <text name="description" left="16" top="32" width="488" height="32" word_wrap="true">
+        Applies to the world and snapshots. Attachment HUDs and interface panels keep their original appearance.
+    </text>
+    <check_box name="enabled" label="Enable effects" control_name="SnowPastelFXEnabled"
+     left="16" top="78" height="20" width="300" />
+    <text name="effect_label" left="16" top="114" width="74" height="20">Effect</text>
+    <combo_box name="effect" left="92" top="110" width="268" height="24" />
+    <button name="open" label="Open FX…" left="372" top="110" width="132" height="24" />
+    <line_editor name="path" left="16" top="142" width="488" height="22" />
+    <slider name="strength" label="Strength" left="16" top="178" width="488" height="22"
+     label_width="76" text_width="48" min_val="0" max_val="1" increment="0.01"
+     decimal_digits="2" initial_value="0" show_text="true" can_edit_text="true" />
+    <text name="strength_mode" left="92" top="206" width="412" height="20" />
+    <button name="defaults" label="FX default" left="16" top="238" width="150" height="24" />
+    <button name="reload" label="Reload FX" left="180" top="238" width="150" height="24" />
+    <button name="snapshot" label="Snapshot…" left="344" top="238" width="160" height="24" />
+    <text name="status" left="16" top="284" width="488" height="48" word_wrap="true" />
+</floater>

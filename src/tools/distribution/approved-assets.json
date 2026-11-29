@@ -1,0 +1,197 @@
+{
+  "library/required-shaders/GShade/Shaders/ReShade.fxh": {
+    "installed_sha256": "ab7e211474a7e8443114856b1f0502f4c5032dcd4b8c708c01f5745bc324e15c",
+    "bundled_sha256": "ab7e211474a7e8443114856b1f0502f4c5032dcd4b8c708c01f5745bc324e15c",
+    "terms": "CC0-1.0"
+  },
+  "effects/ReShade.fxh": {
+    "installed_sha256": "ab7e211474a7e8443114856b1f0502f4c5032dcd4b8c708c01f5745bc324e15c",
+    "bundled_sha256": "ab7e211474a7e8443114856b1f0502f4c5032dcd4b8c708c01f5745bc324e15c",
+    "terms": "CC0-1.0"
+  },
+  "library/required-shaders/GShade/Shaders/LumaSharpen.fx": {
+    "installed_sha256": "909a9122fdf6a01c4ba22039d2f82c45ed3b1caabf2c468e30c57667152ae888",
+    "bundled_sha256": "909a9122fdf6a01c4ba22039d2f82c45ed3b1caabf2c468e30c57667152ae888",
+    "terms": "MIT"
+  },
+  "library/required-shaders/InitialEffects/Dither.fx": {
+    "installed_sha256": "210eaa936e2b902e58e04060d7f5953f43baed857d73c323ce398fa5bc68833a",
+    "bundled_sha256": "210eaa936e2b902e58e04060d7f5953f43baed857d73c323ce398fa5bc68833a",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/Vignette.fx": {
+    "installed_sha256": "613185678414a553b00a76a7c4980b0ac9e19319c87f0c66b83891cd495d16d3",
+    "bundled_sha256": "613185678414a553b00a76a7c4980b0ac9e19319c87f0c66b83891cd495d16d3",
+    "terms": "MIT"
+  },
+  "library/required-shaders/ReShade/Daltonize.fx": {
+    "installed_sha256": "75e623116923b471b2a0ae243db6510267efb40468169075d8cb4b488665185f",
+    "bundled_sha256": "132a7523848611928ab4cec29d87ba3fa1da9862aa18eaf4a40c01993e23c1d8",
+    "terms": "MIT"
+  },
+  "library/required-shaders/ReShade/ReShade.fxh": {
+    "installed_sha256": "bfa89183cfeb99968a58e751cd23afa2f5ff56332b3cf7f08f23e39879badc70",
+    "bundled_sha256": "bfa89183cfeb99968a58e751cd23afa2f5ff56332b3cf7f08f23e39879badc70",
+    "terms": "CC0-1.0"
+  },
+  "library/required-shaders/GShade/Shaders/Levels.fx": {
+    "installed_sha256": "4ecd518199bfce9c3ffb7d0e8ccedac5094865de9e0cd6be15aa2641b6afd97d",
+    "bundled_sha256": "4ecd518199bfce9c3ffb7d0e8ccedac5094865de9e0cd6be15aa2641b6afd97d",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/ColorMatrix.fx": {
+    "installed_sha256": "0142f120688397dcb0115e1c3809afb6b4db29634b19b0292d542b1f78aa62aa",
+    "bundled_sha256": "0142f120688397dcb0115e1c3809afb6b4db29634b19b0292d542b1f78aa62aa",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/Vibrance.fx": {
+    "installed_sha256": "22e0d1d1560306534da43c63d0878bc2ed0a9ad52f472a596e2f038cc1a990ee",
+    "bundled_sha256": "22e0d1d1560306534da43c63d0878bc2ed0a9ad52f472a596e2f038cc1a990ee",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/Curves.fx": {
+    "installed_sha256": "bd4bdf50643c9b1a6d53d58f45af413b8e36e3bd0537b86450c909db5959a58b",
+    "bundled_sha256": "bd4bdf50643c9b1a6d53d58f45af413b8e36e3bd0537b86450c909db5959a58b",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/Monochrome.fx": {
+    "installed_sha256": "86934d7c37f0214cd0baaa24067438b9c938fe68a9ccfccb43f52156fd2d7a78",
+    "bundled_sha256": "86934d7c37f0214cd0baaa24067438b9c938fe68a9ccfccb43f52156fd2d7a78",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/FilmGrain.fx": {
+    "installed_sha256": "41a3ee426ed8421805a760fe44fc6e00336e1c4721013532b412f2b05cbc6ac1",
+    "bundled_sha256": "41a3ee426ed8421805a760fe44fc6e00336e1c4721013532b412f2b05cbc6ac1",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/Technicolor2.fx": {
+    "installed_sha256": "590658ea809c373b9eb3aa37c00bd862f75ffd250baa7e9aa272dac6eabb74fe",
+    "bundled_sha256": "590658ea809c373b9eb3aa37c00bd862f75ffd250baa7e9aa272dac6eabb74fe",
+    "terms": "MIT"
+  },
+  "library/required-shaders/SpecialPhoto/Comic.fx": {
+    "installed_sha256": "80247de56682c2f5e39f21aea6a1daff3e3111e13109663e1c00cc13688ea655",
+    "bundled_sha256": "80247de56682c2f5e39f21aea6a1daff3e3111e13109663e1c00cc13688ea655",
+    "terms": "BSD（ファイル冒頭の条件）"
+  },
+  "library/required-shaders/InitialEffects/Cartoon.fx": {
+    "installed_sha256": "fa9b72f9acca67e67188d5050e4529d0b22d10139e8392302bf01f7ee5ac9a40",
+    "bundled_sha256": "fa9b72f9acca67e67188d5050e4529d0b22d10139e8392302bf01f7ee5ac9a40",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/CAS.fx": {
+    "installed_sha256": "2c4ac21c941cd67eedbf85d846e95cb95fe0d83cbf8738faf8f0a618ef357e0d",
+    "bundled_sha256": "2c4ac21c941cd67eedbf85d846e95cb95fe0d83cbf8738faf8f0a618ef357e0d",
+    "terms": "MIT"
+  },
+  "library/required-shaders/Okami/Okami/RetroTint.fx": {
+    "installed_sha256": "62e2cbc4caf933778752d212df6961328b11f5c33e38463f72eb80c9c3af23b2",
+    "bundled_sha256": "5cb056990e140637b0f1c5c921241035d647c9617a650ac9ba2c430e2a1bd52d",
+    "terms": "BSD（ファイル冒頭の条件）"
+  },
+  "library/required-shaders/GShade/Shaders/Border.fx": {
+    "installed_sha256": "7d193a685f04fda6f98e71c1c6f08c79583ef78692ccd425a7883a84f6921d59",
+    "bundled_sha256": "7d193a685f04fda6f98e71c1c6f08c79583ef78692ccd425a7883a84f6921d59",
+    "terms": "MIT"
+  },
+  "library/required-shaders/Okami/Okami/AdaptiveSharpen.fx": {
+    "installed_sha256": "c58d48a460f2d53e0dff0f8120fe147a529ea3cabd960fa9338ebecd435ea1d3",
+    "bundled_sha256": "c58d48a460f2d53e0dff0f8120fe147a529ea3cabd960fa9338ebecd435ea1d3",
+    "terms": "BSD（ファイル冒頭の条件）"
+  },
+  "library/required-shaders/SpecialPhoto/Chromakey.fx": {
+    "installed_sha256": "2cc0ef1f3f990c13fb5b1596d04494abe9cd369020f6ec7cc8578f2b69663513",
+    "bundled_sha256": "2cc0ef1f3f990c13fb5b1596d04494abe9cd369020f6ec7cc8578f2b69663513",
+    "terms": "CC BY-SA 4.0 · Jakub Maksymilian Fober · 原本"
+  },
+  "library/required-shaders/GShade/Shaders/Sepia.fx": {
+    "installed_sha256": "e8818873894e30f0ab2dab4618bd8fc8bb75b9c1f64ccb6cfdb060db71e51df8",
+    "bundled_sha256": "e8818873894e30f0ab2dab4618bd8fc8bb75b9c1f64ccb6cfdb060db71e51df8",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/Tonemap.fx": {
+    "installed_sha256": "97916d6d20352b8f6ad025ea545fd743f7c2c5e8bc2f2ec9d369f4fc8bc5d9e0",
+    "bundled_sha256": "97916d6d20352b8f6ad025ea545fd743f7c2c5e8bc2f2ec9d369f4fc8bc5d9e0",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/FakeHDR.fx": {
+    "installed_sha256": "37845f3f7492d4b7f46466b0725db8853ba848bf0e32c7eb940e97da1500c2d5",
+    "bundled_sha256": "37845f3f7492d4b7f46466b0725db8853ba848bf0e32c7eb940e97da1500c2d5",
+    "terms": "MIT"
+  },
+  "library/required-shaders/PhotoDependencies/LiftGammaGain.fx": {
+    "installed_sha256": "a336e736ce218bc810e4e45cdbf68eb334516fd3b3056c6931bc2eaf3104e235",
+    "bundled_sha256": "a336e736ce218bc810e4e45cdbf68eb334516fd3b3056c6931bc2eaf3104e235",
+    "terms": "MIT"
+  },
+  "library/required-shaders/SpecialPhoto/ColorfulPoster.fx": {
+    "installed_sha256": "aeeccf533cb33e5386d9bf7738ea94415781043f0321acf6a69dadf87e9a3c1a",
+    "bundled_sha256": "aeeccf533cb33e5386d9bf7738ea94415781043f0321acf6a69dadf87e9a3c1a",
+    "terms": "BSD（ファイル冒頭の条件）"
+  },
+  "library/required-shaders/GShade/Shaders/ChromaticAberration.fx": {
+    "installed_sha256": "9d86d813fd8a5c67f5f3003c1b60d5bcee6a81921fbdb5c89397d36982718ca7",
+    "bundled_sha256": "9d86d813fd8a5c67f5f3003c1b60d5bcee6a81921fbdb5c89397d36982718ca7",
+    "terms": "MIT"
+  },
+  "library/required-shaders/GShade/Shaders/ColorIsolation.fx": {
+    "installed_sha256": "91ba45f69e4b9302a7f7a41709612ed61a35c7c388ebd8f7cce447c9e3ed8404",
+    "bundled_sha256": "91ba45f69e4b9302a7f7a41709612ed61a35c7c388ebd8f7cce447c9e3ed8404",
+    "terms": "BSD（ファイル冒頭の条件）"
+  },
+  "library/required-shaders/SpecialPhoto/Halftone.fx": {
+    "installed_sha256": "9d0c18fb1926a8fdaecbf28951b3aab6c03f283b6d9bf43f776811c711778c2f",
+    "bundled_sha256": "9d0c18fb1926a8fdaecbf28951b3aab6c03f283b6d9bf43f776811c711778c2f",
+    "terms": "CC0-1.0"
+  },
+  "library/required-shaders/InitialEffects/Nostalgia.fx": {
+    "installed_sha256": "b5bb803594ffd6f343d097a1b19e379c2e695bd79fa0ad0b556ef41cacf8d171",
+    "bundled_sha256": "b5bb803594ffd6f343d097a1b19e379c2e695bd79fa0ad0b556ef41cacf8d171",
+    "terms": "MIT"
+  },
+  "library/required-shaders/SpecialPhoto/BilateralComic.fx": {
+    "installed_sha256": "a57e47877890f335ca1ceb1aa8e3f6bc5d205595370a7df8c7f8e51057257a96",
+    "bundled_sha256": "a57e47877890f335ca1ceb1aa8e3f6bc5d205595370a7df8c7f8e51057257a96",
+    "terms": "CC0-1.0"
+  },
+  "library/required-shaders/InitialEffects/ASCII.fx": {
+    "installed_sha256": "7509128efb02322018fa1624cbfda48caf02345e4779b3b173e11d40549ae360",
+    "bundled_sha256": "7509128efb02322018fa1624cbfda48caf02345e4779b3b173e11d40549ae360",
+    "terms": "MIT"
+  },
+  "library/required-shaders/InitialEffects/fastBlur.fx": {
+    "installed_sha256": "f0582e1782b5492ff7514cf3dda6e4fc448232eeeb90f3be1adc314db7058769",
+    "bundled_sha256": "f0582e1782b5492ff7514cf3dda6e4fc448232eeeb90f3be1adc314db7058769",
+    "terms": "MIT"
+  },
+  "library/required-shaders/InitialEffects/SCurve.fx": {
+    "installed_sha256": "741ad6464cb67132f5895421d3df6b6328ef9d4b2846ad03a4b3eabab0e5726a",
+    "bundled_sha256": "741ad6464cb67132f5895421d3df6b6328ef9d4b2846ad03a4b3eabab0e5726a",
+    "terms": "MIT"
+  },
+  "library/required-shaders/SpecialPhoto/MultiTonePoster.fx": {
+    "installed_sha256": "82d01f1a911d63710bcafba8fd4bc89f28eff54a5f0d798a8157662aff3bdc88",
+    "bundled_sha256": "82d01f1a911d63710bcafba8fd4bc89f28eff54a5f0d798a8157662aff3bdc88",
+    "terms": "BSD（ファイル冒頭の条件）"
+  },
+  "library/required-shaders/SpecialPhoto/Oilify.fx": {
+    "installed_sha256": "c38d2f09d14aea36506709d79685859c4da2438e7386e286eb25e8bb07f95bc7",
+    "bundled_sha256": "c38d2f09d14aea36506709d79685859c4da2438e7386e286eb25e8bb07f95bc7",
+    "terms": "CC0-1.0"
+  },
+  "effects/ViewerDepthProbe.fx": {
+    "installed_sha256": "871d7c163a648011b460e3223ac9efa41d16704b8ec6de8a51f934ba4cfe09ce",
+    "bundled_sha256": "871d7c163a648011b460e3223ac9efa41d16704b8ec6de8a51f934ba4cfe09ce",
+    "terms": "SnowPastel"
+  },
+  "library/required-shaders/SpecialPhoto/CRT_Lottes.fx": {
+    "installed_sha256": "a0d417b3506a27e1027983372494ddb1c2e8642ccd9392fc12edb36f26c741f2",
+    "bundled_sha256": "a0d417b3506a27e1027983372494ddb1c2e8642ccd9392fc12edb36f26c741f2",
+    "terms": "Unlicense（CRT_Lottes.fxh）"
+  },
+  "effects/CRT_Lottes.fxh": {
+    "installed_sha256": "93b69599313206f8d1956ad9c81e0562018d1412653068a628dc26d4291f54b8",
+    "bundled_sha256": "93b69599313206f8d1956ad9c81e0562018d1412653068a628dc26d4291f54b8",
+    "terms": "Unlicense（CRT_Lottes.fxh）"
+  }
+}

@@ -1,0 +1,12 @@
+SnowPastel Shade Viewer r3 - Windows x64 tracking test build
+Extract to a physically short path, e.g. C:\sv-src. Requires Windows SDK, VS 2022 C++ and Python with autobuild.
+In PowerShell, from the extracted folder:
+  .\tools\distribution\Build-FromSource.ps1 -Phase runtime
+  .\tools\distribution\Build-FromSource.ps1 -Phase viewer-configure -ToolEnvironment C:\path\to\venv
+  .\tools\distribution\Build-FromSource.ps1 -Phase viewer-build
+  .\tools\distribution\Build-FromSource.ps1 -Phase viewer-test
+Use build-runtime/bin/Release/SnowPastelSharedTracking64.dll and
+viewer/build-vc170-64/newview-shared-tracking/Release/SnowPastelShadeTracking.exe in Viewer/.
+Build tools/distribution/Launcher.cs with csc /target:winexe /define:TRACKING.
+The tracking integration overlays are in work/shared-tracking and work/head-tracking.
+The shipped tracking resources use the three SnowPastelTracked*.fx consumers, shared headers and factory textures.

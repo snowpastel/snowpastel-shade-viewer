@@ -45,4 +45,4 @@ SnowPastel Shade Viewerは、Second Lifeのワールドに画面効果を加え�
 
 ## ソースとビルド
 
-r3の対応ソースにはViewer本体、組み込みReShade、追従エフェクト、プリセット、Windows用ランチャーが含まれます。再ビルドする場合は、対応ソースZIPの `BUILD.txt` を参照してください。[r3対応ソース（ZIP）](https://github.com/snowpastel/snowpastel-shade-viewer/releases/download/v26.5.0.1-r3/SnowPastel-Shade-Viewer-26.5.0.1-win64-r3-sources.zip) ／ [リリースとSHA-256](https://github.com/snowpastel/snowpastel-shade-viewer/releases/tag/v26.5.0.1-r3)
+r3の対応ソースにはViewer本体、組み込みReShade、追従エフェクト、プリセット、Windows用ランチャーが含まれます。GitHubで[Viewer本体](src/viewer/indra)、[部位追従の実装](src/work/shared-tracking)、[エフェクトとプリセット](src/effects)を閲覧できます。再ビルドする場合は[Windows用ビルド手順](src/BUILD.txt)を参照してください。[r3対応ソース（ZIP）](https://github.com/snowpastel/snowpastel-shade-viewer/releases/download/v26.5.0.1-r3/SnowPastel-Shade-Viewer-26.5.0.1-win64-r3-sources.zip) ／ [リリースとSHA-256](https://github.com/snowpastel/snowpastel-shade-viewer/releases/tag/v26.5.0.1-r3)

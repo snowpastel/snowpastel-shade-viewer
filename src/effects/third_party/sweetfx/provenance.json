@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/CeeJayDK/SweetFX",
+  "commit": "93ddf39b357f5da534ed6d34ba4ec8cc7dcfa361",
+  "upstream_path": "Shaders/SweetFX/Sepia.fx",
+  "license": "MIT; Copyright (c) 2014 CeeJayDK; full text in LICENSE",
+  "upstream_sha256": "4a4c7b4a3cc6cdf717aa96f0d3586b98c143a5584a29fd3a9d57aecd895b0bc6",
+  "license_sha256": "9b2e0b3ff53493f211e39390947716cd16ee559303dac0713ad4b12228dbce51",
+  "adapted_sha256": "64e6bec8a623f3392344c31f3d3e4b7a72de8e8d0d3334db2037523e6ce84424",
+  "compat_sha256": "32a5b2edc6d7426cc4e598fb4345ca9c09c189ecb75835e10a727d9fcb0a0cae",
+  "pixel_function_unchanged": true,
+  "changes": [
+    "Tint fixed to upstream default (0.55,0.43,0.42)",
+    "UI macro expanded to slider annotation",
+    "ReShade.fxh replaced by explicit single COLOR point/clamp shim",
+    "shim vertex UV uses OpenGL lower-left origin",
+    "RGB-only pixel result wrapped with incoming alpha for Viewer target",
+    "GenerateMipMaps=false for single-level world target"
+  ],
+  "unmodified_fx_compatibility": false
+}

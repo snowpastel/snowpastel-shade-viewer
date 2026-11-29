@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<floater name="fx_explorer" title="画面効果">
+ <string name="distributed">配布プリセット</string>
+ <string name="presets">画面効果</string>
+ <string name="library_files">ライブラリ直下</string>
+ <string name="favorites">お気に入り</string>
+ <string name="folder_count">[NAME]（[COUNT]）</string>
+ <string name="favorites_tip">プリセットを右クリックして、お気に入りへ追加・解除できます。</string>
+ <string name="favorite">お気に入りに追加</string>
+ <string name="unfavorite">お気に入りから解除</string>
+ <string name="waiting">ワールド・ReShadeの準備待ち</string>
+ <string name="empty">このフォルダに画面効果のプリセットはありません。</string>
+ <string name="no_matches">このフォルダに一致するプリセットはありません。</string>
+ <filter_editor name="filter" label="このフォルダのプリセット名を検索" />
+ <button name="previous" tool_tip="前のプリセット（ReShade）" />
+ <button name="next" tool_tip="次のプリセット（ReShade）" />
+ <check_box name="enabled" tool_tip="ReShade全体の効果をON／OFF" />
+</floater>

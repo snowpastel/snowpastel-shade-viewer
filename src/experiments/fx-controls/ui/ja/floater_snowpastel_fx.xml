@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<floater name="snowpastel_fx" title="画面エフェクト">
+    <string name="sepia">Sepia（SweetFX原本）</string>
+    <string name="mono">白黒</string>
+    <string name="loaded">適用中 ― ワールドのみ</string>
+    <string name="off">エフェクトはオフです</string>
+    <string name="pending">ワールド表示待ち・エフェクト読み込み中…</string>
+    <string name="failed">読み込めませんでした。ワールドは通常表示です。</string>
+    <string name="fx_default">FXの初期値を使用中</string>
+    <string name="adjusted">調整した強さを使用中</string>
+    <string name="strength_unavailable">対応するFXの読み込み後に強さを調整できます。</string>
+    <text name="description">ワールドと撮影画像に適用します。装着HUDや操作パネルの色・文字はそのまま表示します。</text>
+    <check_box name="enabled" label="エフェクトを有効にする" />
+    <text name="effect_label">エフェクト</text>
+    <button name="open" label="FXを開く…" />
+    <slider name="strength" label="強さ" />
+    <button name="defaults" label="FXの初期値に戻す" />
+    <button name="reload" label="再読み込み" />
+    <button name="snapshot" label="撮影…" />
+</floater>

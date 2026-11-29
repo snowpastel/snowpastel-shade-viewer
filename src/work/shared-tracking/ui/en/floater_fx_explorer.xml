@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<floater name="fx_explorer" title="Screen Effects" layout="topleft"
+ width="480" height="260" min_width="360" min_height="180" can_resize="true"
+ can_minimize="true" save_rect="true" reuse_instance="true" single_instance="true">
+ <string name="distributed">Downloaded presets</string>
+ <string name="presets">Screen Effects</string>
+ <string name="library_files">Library root presets</string>
+ <string name="favorites">Favorites</string>
+ <string name="folder_count">[NAME] ([COUNT])</string>
+ <string name="favorites_tip">Right-click a preset to add or remove a favorite.</string>
+ <string name="favorite">Add to favorites</string>
+ <string name="unfavorite">Remove from favorites</string>
+ <string name="waiting">Waiting for the world / ReShade</string>
+ <string name="empty">No screen effect presets in this folder.</string>
+ <string name="no_matches">No matching presets in this folder.</string>
+ <button name="previous" label="&lt;" tool_tip="Previous preset (ReShade)" left="8" top="4" width="24" height="22" follows="left|top" />
+ <combo_box name="preset" left="36" top="4" width="358" height="22" follows="left|right|top" allow_text_entry="false" />
+ <button name="next" label="&gt;" tool_tip="Next preset (ReShade)" left="398" top="4" width="24" height="22" follows="right|top" />
+ <check_box name="enabled" label="ON" tool_tip="Enable all ReShade effects" left="428" top="5" width="46" height="20" follows="right|top" />
+ <filter_editor name="filter" label="Filter presets in this folder" left="8" top="30" width="464" height="21"
+  follows="left|right|top" />
+ <layout_stack name="browser" orientation="horizontal" left="8" top="55" width="464" height="197"
+  follows="all" animate="false" show_drag_handle="true">
+  <layout_panel name="folder_panel" width="144" height="197" min_dim="92" auto_resize="false" user_resize="true">
+   <panel name="folders" left="0" top="0" width="144" height="197" follows="all" />
+  </layout_panel>
+  <layout_panel name="item_panel" width="316" height="197" min_dim="180" auto_resize="true" user_resize="true">
+   <scroll_list name="items" left="0" top="0" width="316" height="197" follows="all" draw_heading="false"
+    multi_select="false" commit_on_selection_change="false" commit_on_keyboard_movement="true" draw_stripes="false" can_sort="false">
+    <scroll_list.columns name="icon" width="18" />
+    <scroll_list.columns name="name" dynamic_width="true" />
+   </scroll_list>
+  </layout_panel>
+ </layout_stack>
+</floater>
