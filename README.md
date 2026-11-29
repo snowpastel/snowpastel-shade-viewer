@@ -1,69 +1,32 @@
 # SnowPastel Shade Viewer
 
-Second Lifeの画面にエフェクトを加え、撮影時の画作りを扱う実験Viewer。
+[**Windows x64 試用版 26.5.0.1 r3 をダウンロード（ZIP）**](https://github.com/snowpastel/snowpastel-shade-viewer/releases/download/v26.5.0.1-r3/SnowPastel-Shade-Viewer-26.5.0.1-win64-r3.zip)　[試用前のご案内](#試用前のご案内)
 
-**現在は調査・開発準備の段階です。Viewerの機能実装や、このプロジェクトとしてのビルド・撮影検証はまだ行っていません。**
+SnowPastel Shade Viewerは、Second Lifeのワールドに画面効果を加えて、その場で見ながら撮影できるViewerです。アバターが動いても顔のモザイクを追従させたり、顔にPNG画像を重ねたりできます。装着HUDや操作パネルは効果をかけた後で描画されます。
 
-## 目指す機能
+![複数のアバターの顔に画像を重ね、体の一部にぼかしとモザイクをかけたワールドの撮影例](tracking-preview.png)
 
-- 色調・LUT・光のにじみ・周辺減光などのリアルタイム画面効果。
-- 範囲を指定するモザイク・ぼかしと、対象アバターへの追従。
-- 顔付近へのピント追従。カメラの構図を動かす操作とは分ける。
-- 効果の順番・強さ・プリセットの操作と、撮影画像への反映。
+部位ごとに画像・ぼかし・モザイクを組み合わせた例です。部位追従の開発版で撮影しました。
 
-上記は構想で、利用可能な機能の一覧ではありません。既存ReShade/GShadeプリセットの完全互換は未決定です。
+## 初めて起動する
 
-## 画面効果の基本方針
+1. Windows x64用ZIPを、新しい書き込み可能なフォルダーにすべて展開します。
+2. 展開したフォルダーの一番上にある **SnowPastel Shade Viewer.exe** をダブルクリックし、Second Lifeにログインします。
+3. 初期設定では自分の顔にモザイクがかかります。**ワールド → 画面効果 → SnowPastel → 部位追従** を開き、使いたいプリセットをダブルクリックしてください。
+4. **ワールド → ReShade詳細** で選択中の効果を開くと、モザイクの粒の幅、範囲の大きさ・位置・形、境目の柔らかさなどを調整できます。
 
-**追加する画面効果はワールドだけに適用し、装着HUD・パネル・文字などのUIには効果をかけないことを標準にします。**
+## r3で使える画面効果
 
-描画順は「ワールド → 画面効果 → 装着HUD → パネル・文字などのUI」を基本とし、HUDとUIの色・鮮明さ・操作上の読みやすさを保ちます。通常表示に加え、静止画保存や動画録画に使う画面でも同じ方針で検証します。これは2026-11-27に確認した開発方針で、実装済みの機能ではありません。
+186本のプリセットを収録しています。部位追従はモザイク・ぼかし・画像が各15本。自分だけ・自分以外・全員のいずれに適用するかを選び、顔・胸・股間・全体・3か所を指定できます。距離に応じてモザイクの粒、ぼかしの強さ、画像の不透明度を変えられます。
 
-## 開発の入口
+写真の色調、丸ドットなどのフィルターに加え、雨のしずく、陽炎、画面の揺れなどのゲーム演出も20本あります。撮影にはViewerのスナップショットを使います。
 
-1. [調査の結論と構成案](docs/research/解析と構成案.md)を読む。
-2. [開発手順](docs/DEVELOPMENT.md)に従って、固定コミットのソースを用意する。
-3. [最初の実験と検証項目](docs/ROADMAP.md)から、実装する範囲を決める。
-4. 効果や素材を採用するときは[上流コード・素材の条件](docs/THIRD_PARTY.md)を確認する。
+## 試用前のご案内
 
-起点は公式Viewer **26.5.0**、コミット`c74c2c9bcbee16aef25b47487fb3211d4d5fe238`。既存の複数ビューViewerやHTML UI Viewerとは独立して評価します。
+- **対応環境と制限**　配布している実行ファイルはWindows x64用です。追従範囲はアバターの骨格から計算するため、体形やポーズによって位置の調整が必要です。遮蔽物の後ろでも加工が重なる場合があります。霜の表現は試作段階で、動画録画への反映は未確認です。
+- **保存先と通信**　付属ランチャーは展開先の `UserData` に設定・ログ・キャッシュを保存します。ログインやワールド表示にはSecond Lifeのサービスと通信し、組み込みのReShadeはGitHubでバージョンを確認します。[利用案内とプライバシー方針](https://github.com/snowpastel/snowpastel-shade-viewer/releases/download/v26.5.0.1-r3/READ-BEFORE-INSTALL.html)
+- **提供元**　公式Viewer 26.5を基にSnowPastelが改変した試用版です。個別サポートは提供していません。This software is not provided or supported by Linden Lab, the makers of Second Life.
 
-## ソースの準備
+## ソースとビルド
 
-GitとPython 3.12以降を用意し、このリポジトリを取得したディレクトリーで実行します。
-
-```powershell
-python tools/fetch_sources.py
-python tools/fetch_sources.py --verify
-```
-
-標準ではViewerとビルド補助の3リポジトリを`sources/`へ取得します。参照用のReShade等も読む場合:
-
-```powershell
-python tools/fetch_sources.py --references
-python tools/fetch_sources.py --references --verify
-```
-
-このスクリプトはソース取得と確認だけを行います。パッケージのインストール、上流スクリプトの実行、ビルド、Viewer起動、ログインは行いません。`sources/`はGit管理対象外で、取得元とコミットを[sources.lock.json](sources.lock.json)で固定します。
-
-## 構成
-
-```text
-README.md                 プロジェクトの入口
-AGENTS.md                 作業の前提と境界
-sources.lock.json         ソースの取得元・固定コミット
-docs/DEVELOPMENT.md        開発環境と次に実施する作業
-docs/ROADMAP.md            初回実験の範囲と検証項目
-docs/THIRD_PARTY.md        上流コード・素材の扱い
-docs/research/             2026-11-27の解析・目録・検証用ハッシュ
-tools/fetch_sources.py    固定版ソースの取得・確認
-sources/                  ローカル取得物（Git管理対象外）
-work/                     実装用コピー／worktree（Git管理対象外）
-artifacts/                ビルド・検証出力（Git管理対象外）
-```
-
-## 配布について
-
-ViewerコードのLGPL、利用する効果・共通部品・画像素材の個別条件、Linden Labの第三者Viewer規約に従って配布する構成を検討します。公開されているプリセットやLUTを、そのまま製品へ同梱できるとは扱いません。本リポジトリに上流のシェーダー・プリセット・画像素材・Viewer実行ファイルは同梱していません。
-
-本プロジェクトはLinden Labによる提供・サポートではありません。
+r3の対応ソースにはViewer本体、組み込みReShade、追従エフェクト、プリセット、Windows用ランチャーが含まれます。再ビルドする場合は、対応ソースZIPの `BUILD.txt` を参照してください。[r3対応ソース（ZIP）](https://github.com/snowpastel/snowpastel-shade-viewer/releases/download/v26.5.0.1-r3/SnowPastel-Shade-Viewer-26.5.0.1-win64-r3-sources.zip) ／ [リリースとSHA-256](https://github.com/snowpastel/snowpastel-shade-viewer/releases/tag/v26.5.0.1-r3)
